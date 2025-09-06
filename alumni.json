@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Alice Johnson",
+    "degree": "Computer Science",
+    "year": "2020",
+    "image": "images/alice.jpg",
+    "bio": "Software engineer at TechCorp. Passionate about coding and mentoring."
+  },
+  {
+    "name": "Michael Smith",
+    "degree": "Business Administration",
+    "year": "2019",
+    "image": "images/michael.jpg",
+    "bio": "Business analyst at FinGroup. Loves entrepreneurship and networking."
+  },
+  {
+    "name": "Sara Lee",
+    "degree": "Mechanical Engineering",
+    "year": "2021",
+    "image": "images/sara.jpg",
+    "bio": "Mechanical engineer at AutoWorks. Enjoys robotics and innovation."
+  },
+  {
+    "name": "Daniel Brown",
+    "degree": "Economics",
+    "year": "2019",
+    "image": "images/daniel.jpg",
+    "bio": "Economist at MarketWatch. Interested in policy and development."
+  },
+  {
+    "name": "Emily Davis",
+    "degree": "Law",
+    "year": "2020",
+    "image": "images/emily.jpg",
+    "bio": "Legal advisor at JusticeNow. Advocates for youth empowerment."
+  }
+]

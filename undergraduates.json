@@ -1,0 +1,23 @@
+[
+  {
+    "name": "James Lado",
+    "program": "Computer Science",
+    "year": "2024",
+    "image": "images/james.jpg",
+    "bio": "Active in coding clubs and student leadership."
+  },
+  {
+    "name": "Grace Ajak",
+    "program": "Nursing",
+    "year": "2023",
+    "image": "images/grace.jpg",
+    "bio": "Community volunteer and health advocate."
+  },
+  {
+    "name": "Peter Chol",
+    "program": "Agriculture",
+    "year": "2025",
+    "image": "images/peter.jpg",
+    "bio": "Interested in sustainable farming and youth empowerment."
+  }
+]

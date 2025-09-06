@@ -1,0 +1,23 @@
+[
+  {
+    "name": "John Garang",
+    "program": "Civil Engineering",
+    "year": "2022",
+    "image": "images/john.jpg",
+    "bio": "Civil engineer passionate about infrastructure and community development."
+  },
+  {
+    "name": "Mary Nyang",
+    "program": "Medicine",
+    "year": "2021",
+    "image": "images/mary.jpg",
+    "bio": "Medical doctor dedicated to public health and youth mentorship."
+  },
+  {
+    "name": "Peter Deng",
+    "program": "Business Administration",
+    "year": "2023",
+    "image": "images/peter.jpg",
+    "bio": "Business graduate focused on entrepreneurship and leadership."
+  }
+]

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support Us - SSSU-JU Association</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      background: linear-gradient(135deg, #e3f0ff 0%, #f8f9fa 100%);
+      min-height: 100vh;
+    }
+    .support-hero {
+      text-align: center;
+      padding: 2.5rem 1rem 1.5rem 1rem;
+      background: #1a2a3a;
+      color: #fff;
+      border-radius: 0 0 32px 32px;
+      margin-bottom: 2rem;
+    }
+    .support-hero h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+      letter-spacing: 1px;
+    }
+    .support-hero p {
+      font-size: 1.15rem;
+      margin-bottom: 0.5rem;
+      opacity: 0.9;
+    }
+    .bank-cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      margin-bottom: 2rem;
+    }
+    .bank-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 24px rgba(30,60,90,0.08);
+      padding: 2rem 1.5rem;
+      min-width: 260px;
+      max-width: 340px;
+      flex: 1 1 260px;
+      text-align: left;
+      position: relative;
+      border-left: 6px solid #1a2a3a;
+      transition: box-shadow 0.2s;
+    }
+    .bank-card:hover {
+      box-shadow: 0 8px 32px rgba(30,60,90,0.16);
+      border-left-color: #ffd700;
+    }
+    .bank-card .bank-icon {
+      font-size: 2.5rem;
+      color: #1a2a3a;
+      margin-bottom: 0.5rem;
+    }
+    .bank-card h3 {
+      margin: 0 0 0.5rem 0;
+      color: #1a2a3a;
+      font-size: 1.25rem;
+    }
+    .bank-card p {
+      margin: 0.3rem 0;
+      font-size: 1.05rem;
+      color: #333;
+    }
+    .bank-card .account-number {
+      font-weight: bold;
+      font-size: 1.1rem;
+      color: #00796b;
+      letter-spacing: 1px;
+    }
+    .donation-note {
+      text-align: center;
+      font-size: 1.1rem;
+      margin: 2rem 0 1rem 0;
+      color: #1a2a3a;
+      font-weight: 500;
+    }
+    @media (max-width: 700px) {
+      .bank-cards { flex-direction: column; gap: 1.2rem; }
+      .bank-card { max-width: 98vw; }
+      .support-hero { border-radius: 0 0 18px 18px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-container">
+      <img src="images/logo.jpg" alt="SSSU-JU Logo" class="logo" />
+      <span class="logo-name">SSSU-JU</span>
+    </div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <nav>
+      <ul id="nav-list">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#programs">Programs</a></li>
+        <li><a href="index.html#events">Events</a></li>
+        <li class="dropdown">
+          <a href="#">Community ▾</a>
+          <ul class="dropdown-content">
+            <li><a href="undergraduate.html">Undergraduate</a></li>
+            <li><a href="graduates.html">Graduates</a></li>
+            <li><a href="alumni.html">Alumni</a></li>
+          </ul>
+        </li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="support.html" class="btn btn-primary">Support Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="support-hero">
+      <h1><i class="fa-solid fa-hands-holding-heart"></i> Support SSSU-JU</h1>
+      <p>Your contribution empowers South Sudanese students at Jimma University.<br>
+      Every donation helps us build a brighter future together!</p>
+    </section>
+
+    <div class="bank-cards">
+      <div class="bank-card">
+        <div class="bank-icon"><i class="fa-solid fa-building-columns"></i></div>
+        <h3>Commercial Bank of Ethiopia (CBE)</h3>
+        <p>Account Name:</p>
+        <p class="account-number">SOUTH SUDAN STUDENTS U-JU</p>
+        <p>Account Number:</p>
+        <p class="account-number">1000709982428</p>
+        <p>Branch: Jimma Branch</p>
+      </div>
+      <div class="bank-card">
+        <div class="bank-icon"><i class="fa-solid fa-building"></i></div>
+        <h3>Abyssinia Bank</h3>
+        <p>Account Name:</p>
+        <p class="account-number">SSSU-JU Association</p>
+        <p>Account Number:</p>
+        <p class="account-number">NOT YET</p>
+        <p>Branch: Jimma Branch</p>
+      </div>
+    </div>
+
+    <div class="donation-note">
+      <i class="fa-solid fa-circle-info"></i>
+      For international supporters, please contact us for more options.<br>
+      Thank you for your generosity!
+    </div>
+  </main>
+
+    <!-- Footer Section -->
+<footer>
+  <div class="footer-container">
+    <!-- About -->
+    <div class="footer-col">
+      <h4 class="brand">Future for the Nation</h4>
+      <p>
+        Empowering young people to connect and be active 
+        community contributors through education, mentorship, and meaningful opportunities.
+      </p>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Programs</a></li>
+        <li><a href="#">Events</a></li>
+        <li><a href="#">Team</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-col">
+      <h4>Stay Updated</h4>
+      <p>Subscribe to our newsletter for updates on events and opportunities.</p>
+      <form class="newsletter">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit"><i class="fas fa-envelope"></i></button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    <p>© 2025 Design by Ram. All rights reserved.</p>
+    <div>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Code of Conduct</a>
+    </div>
+  </div>
+  </footer>
+
+  <script>
+    // Responsive menu toggle
+    function toggleMenu() {
+      const navList = document.getElementById('nav-list');
+      navList.classList.toggle('open');
+    }
+    // Dropdown toggle for both desktop and mobile
+    document.addEventListener('DOMContentLoaded', function () {
+      const dropdown = document.querySelector('.dropdown');
+      const dropdownToggle = dropdown?.querySelector('a');
+      if (dropdown && dropdownToggle) {
+        dropdownToggle.addEventListener('click', function (e) {
+          e.preventDefault();
+          dropdown.classList.toggle('open');
+        });
+        document.addEventListener('click', function (e) {
+          if (!dropdown.contains(e.target) && !dropdownToggle.contains(e.target)) {
+            dropdown.classList.remove('open');
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
